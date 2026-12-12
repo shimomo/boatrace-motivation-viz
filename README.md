@@ -37,4 +37,4 @@
 - データの正確性は保証しません。取得元の仕様変更等により動作が変わる可能性があります。
 
 ## ライセンス
-Boatrace Motivation Viz は [MITライセンス](LICENSE) の元で公開されています。
+Boatrace Motivation Viz は [MITライセンス](LICENSE) の下で公開されています。
