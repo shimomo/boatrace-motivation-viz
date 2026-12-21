@@ -10,7 +10,6 @@ updates:
     commit-message:
       prefix: "chore"
       prefix-development: "chore"
-      include: "scope"
     labels: ["dependencies", "github-actions"]
     open-pull-requests-limit: 10
 
@@ -24,7 +23,6 @@ updates:
     commit-message:
       prefix: "chore"
       prefix-development: "chore"
-      include: "scope"
     labels: ["dependencies", "javascript"]
     open-pull-requests-limit: 10
     ignore:
